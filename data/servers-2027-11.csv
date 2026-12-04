@@ -25,6 +25,7 @@ replicate-flux-mcp,https://github.com/awkoy/replicate-flux-mcp,Image Generation,
 mcp-replicate,https://github.com/deepfates/mcp-replicate,Image Generation,94,2025-09,stdio,No,Model Context Protocol server for Replicate API model runner
 meshy-mcp-server,https://github.com/meshy-dev/meshy-mcp-server,3D & Spatial,90,2026-11,stdio,No,Text-to-3D and image-to-3D mesh generation platform
 spline-mcp-server,https://github.com/aydinfer/spline-mcp-server,3D & Spatial,85,2026-03,stdio,No,MCP server for interacting with Spline 3D design scenes
+Mint MCP,https://github.com/mintdotgg/mint-agent-skills,3D & Spatial,0,2026-11,Streamable HTTP + OAuth,No,Remote MCP server to generate and revise 3D models from text or reference images and download GLB
 armavita-meta-ads-mcp,https://github.com/EfrainTorres/armavita-meta-ads-mcp,Ad Automation,79,2026-09,stdio,No,Meta Marketing API v26 MCP server for campaigns and creatives
 dcc-mcp-core,https://github.com/dcc-mcp/dcc-mcp-core,DCC Control Plane,73,2026-11,stdio/REST,No,Shared Rust/Python control plane and test harness for DCC suites
 fal-mcp-server,https://github.com/luminarylane/fal-mcp-server,Image Generation,61,2026-05,stdio,No,MCP server for fal.ai image, video, and audio generation

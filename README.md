@@ -157,6 +157,7 @@ Most generative MCP wrappers run API calls without a confirmation loop. For team
 |---|---|---|---|
 | [meshy-dev/meshy-mcp-server](https://github.com/meshy-dev/meshy-mcp-server) | Text-to-3D and image-to-3D mesh generation platform with automated UV mapping and texturing. | ⭐ 90 | 2026-11 |
 | [aydinfer/spline-mcp-server](https://github.com/aydinfer/spline-mcp-server) | Connects agents to Spline 3D design scenes: inspect objects, animate variables, and trigger exports. | ⭐ 85 | 2026-03 |
+| [mintdotgg/mint-agent-skills](https://github.com/mintdotgg/mint-agent-skills) | Mint's remote MCP server (Streamable HTTP + OAuth, `https://mcp.mint.gg/mcp`): generate and revise 3D models from text or reference images and download GLB. Repo holds client config and agent skills; generation uses Mint Credits. | ⭐ 0 | 2026-11 |
 
 ---
 
