@@ -32,6 +32,7 @@ remotion-mcp-app,https://github.com/mcp-use/remotion-mcp-app,Video & Motion,60,2
 linkedin-ads-mcp,https://github.com/danielpopamd/linkedin-ads-mcp,Ad Automation,42,2026-09,stdio,No,LinkedIn Ads MCP server with tools across campaigns and creatives
 artbucket,https://github.com/pwnera/artbucket,Brand & DAM,32,2026-11,stdio,No,Self-hosted DAM and brand manager providing guidelines-as-data
 runway-api-mcp-server,https://github.com/runwayml/runway-api-mcp-server,Video & Motion,23,2026-09,stdio,No,Official Runway server for image and video generation
+vidmoat-recipes,https://github.com/fredabila/vidmoat-recipes,Video & Motion,0,2026-09,Streamable HTTP + OAuth,No,"Hosted Vidmoat AI video editor over remote MCP: agents edit a real multi-track timeline with captions, colour, audio and AI shots, then render MP4"
 MidjourneyMCP,https://github.com/AceDataCloud/MidjourneyMCP,Image Generation,17,2026-11,stdio,No,Midjourney image generation and upscaling via Ace Data Cloud
 brandsystem-mcp,https://github.com/Brandcode-Studio/brandsystem-mcp,Brand & Tokens,15,2026-11,stdio,No,Converts brand guidelines and Figma styles into portable .brand rules
 Berrys AI Canvas,https://github.com/BerryAILABS/berrys-mcp,Creative Studio,0,2026-11,Streamable HTTP + OAuth,Yes,"Visual canvas OS, persistent brand memory, shot-to-shot video continuity, and quote-and-confirm spend governance"

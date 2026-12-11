@@ -84,6 +84,7 @@ Agents are moving past raw text prompts into declarative composition, automated 
 | [VelornLabs/velorn](https://github.com/VelornLabs/velorn) | AI-native video editing engine built around real timeline sequences and generative asset tracks. | ⭐ 524 | 2026-10 |
 | [mcp-use/remotion-mcp-app](https://github.com/mcp-use/remotion-mcp-app) | React-based programmatic video generation in Remotion with an interactive preview player. | ⭐ 60 | 2026-10 |
 | [runwayml/runway-api-mcp-server](https://github.com/runwayml/runway-api-mcp-server) | Official Runway server for generative video generation and motion brush triggers. | ⭐ 23 | 2026-09 |
+| [fredabila/vidmoat-recipes](https://github.com/fredabila/vidmoat-recipes) | Hosted Vidmoat AI video editor over remote MCP (Streamable HTTP, OAuth or API key, `https://api.vidmoat.com/api/mcp`): agents edit a real multi-track timeline with captions, colour, audio and AI shots, then render MP4. The repo holds recipes and agent setup. | ⭐ 0 | 2026-09 |
 
 ---
 
