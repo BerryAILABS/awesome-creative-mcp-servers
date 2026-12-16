@@ -158,6 +158,7 @@ Most generative MCP wrappers run API calls without a confirmation loop. For team
 | [meshy-dev/meshy-mcp-server](https://github.com/meshy-dev/meshy-mcp-server) | Text-to-3D and image-to-3D mesh generation platform with automated UV mapping and texturing. | ⭐ 90 | 2026-11 |
 | [aydinfer/spline-mcp-server](https://github.com/aydinfer/spline-mcp-server) | Connects agents to Spline 3D design scenes: inspect objects, animate variables, and trigger exports. | ⭐ 85 | 2026-03 |
 
+| [flatlogic/cadground](https://github.com/flatlogic/cadground) | Gives agents a virtual drone and MCP tools to inspect real-world scans, take measurements and reconstruct editable CAD geometry. | ⭐ 136 | 2026-12 |
 ---
 
 ## 10. Ad Creative & Campaign Automation
