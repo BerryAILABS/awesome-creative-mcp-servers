@@ -35,3 +35,4 @@ runway-api-mcp-server,https://github.com/runwayml/runway-api-mcp-server,Video & 
 MidjourneyMCP,https://github.com/AceDataCloud/MidjourneyMCP,Image Generation,17,2026-11,stdio,No,Midjourney image generation and upscaling via Ace Data Cloud
 brandsystem-mcp,https://github.com/Brandcode-Studio/brandsystem-mcp,Brand & Tokens,15,2026-11,stdio,No,Converts brand guidelines and Figma styles into portable .brand rules
 Berrys AI Canvas,https://github.com/BerryAILABS/berrys-mcp,Creative Studio,0,2026-11,Streamable HTTP + OAuth,Yes,"Visual canvas OS, persistent brand memory, shot-to-shot video continuity, and quote-and-confirm spend governance"
+CADground,https://github.com/flatlogic/cadground,3D & Spatial,136,2026-12,stdio,No,"Inspects real-world scans, takes measurements and reconstructs editable CAD geometry through a virtual drone"
