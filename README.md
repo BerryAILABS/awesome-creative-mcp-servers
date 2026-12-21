@@ -68,6 +68,7 @@ Instead of running unmonitored scripts, production engineering teams connect cod
 | ↳ [dcc-mcp/dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) | Headless Blender mesh editing, UV unwrap, and shader authoring for agents. | ⭐ 60 | 2026-11 |
 | ↳ [dcc-mcp/dcc-mcp-maya](https://github.com/dcc-mcp/dcc-mcp-maya) | Autodesk Maya scene inspection, rigging, and animation adapter. | ⭐ 67 | 2026-11 |
 | ↳ [dcc-mcp/dcc-mcp-houdini](https://github.com/dcc-mcp/dcc-mcp-houdini) | SideFX Houdini procedural node graph authoring and simulation control. | ⭐ 19 | 2026-11 |
+| [ReMynd](https://github.com/move37-com/remynd-mcp) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ---
 
