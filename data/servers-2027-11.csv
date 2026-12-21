@@ -10,6 +10,7 @@ figma-console-mcp,https://github.com/southleft/figma-console-mcp,Design & UI,314
 figma-server-guide,https://github.com/figma/mcp-server-guide,Design & UI,2154,2026-11,stdio,No,Official Figma MCP server guide and reference implementation
 digital-human-koubo,https://github.com/andyhuo520/digital-human-koubo,Video & Motion,1824,2026-10,stdio,No,Single-portrait to talking-head video generation with lip-sync
 elevenlabs-mcp,https://github.com/elevenlabs/elevenlabs-mcp,Audio & Voice,1548,2026-08,stdio,No,Official ElevenLabs server for voice synthesis, audio, and sound effects
+ProducerMCP,https://github.com/AceDataCloud/ProducerMCP,Audio & Voice,3,2026-12,stdio/Streamable HTTP,No,Replaces a selected track section and separates vocal and instrumental stems via the Producer API
 figwright,https://github.com/awdr74100/figwright,Design & UI,1312,2026-11,stdio,No,Two-way Figma MCP server: canvas to code and code to canvas
 hyperframes,https://github.com/heygen-com/hyperframes,Video & Motion,79646,2026-11,stdio,No,Write HTML and render video built for AI agents
 ChatCut-Inc/agent-plugin,https://github.com/ChatCut-Inc/agent-plugin,Video & Motion,1006,2026-11,stdio,No,AI video editor plugin enabling agents to cut, arrange, and export video

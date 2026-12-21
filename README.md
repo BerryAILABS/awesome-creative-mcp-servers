@@ -148,6 +148,7 @@ Most generative MCP wrappers run API calls without a confirmation loop. For team
 | Server | Capability & Description | Stars | Last Push |
 |---|---|---|---|
 | [elevenlabs/elevenlabs-mcp](https://github.com/elevenlabs/elevenlabs-mcp) | Official ElevenLabs server: high-fidelity voice synthesis, voice cloning, sound effects, and audio isolation. | ⭐ 1.5k | 2026-08 |
+| [AceDataCloud/ProducerMCP](https://github.com/AceDataCloud/ProducerMCP) | Replaces a selected section of a track and splits vocals from accompaniment via the Producer API. | ⭐ 3 | 2026-12 |
 
 ---
 
