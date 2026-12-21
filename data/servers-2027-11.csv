@@ -33,5 +33,6 @@ linkedin-ads-mcp,https://github.com/danielpopamd/linkedin-ads-mcp,Ad Automation,
 artbucket,https://github.com/pwnera/artbucket,Brand & DAM,32,2026-11,stdio,No,Self-hosted DAM and brand manager providing guidelines-as-data
 runway-api-mcp-server,https://github.com/runwayml/runway-api-mcp-server,Video & Motion,23,2026-09,stdio,No,Official Runway server for image and video generation
 MidjourneyMCP,https://github.com/AceDataCloud/MidjourneyMCP,Image Generation,17,2026-11,stdio,No,Midjourney image generation and upscaling via Ace Data Cloud
+creative-studio-marketplace,https://github.com/SalumuRamazani/creative-studio-marketplace,Image Generation,0,2026-12,Streamable HTTP,Yes,"Hosted MCP with 52 tools across 78 video, image, and audio models; credit-based spend"
 brandsystem-mcp,https://github.com/Brandcode-Studio/brandsystem-mcp,Brand & Tokens,15,2026-11,stdio,No,Converts brand guidelines and Figma styles into portable .brand rules
 Berrys AI Canvas,https://github.com/BerryAILABS/berrys-mcp,Creative Studio,0,2026-11,Streamable HTTP + OAuth,Yes,"Visual canvas OS, persistent brand memory, shot-to-shot video continuity, and quote-and-confirm spend governance"

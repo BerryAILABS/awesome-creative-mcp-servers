@@ -99,6 +99,7 @@ Connecting agents to generative diffusion and flux models, either hosted locally
 | [deepfates/mcp-replicate](https://github.com/deepfates/mcp-replicate) | Universal runner for arbitrary open-weights generative models hosted on Replicate. | ⭐ 94 | 2025-09 |
 | [luminarylane/fal-mcp-server](https://github.com/luminarylane/fal-mcp-server) | Multi-modal connector for fal.ai: high-throughput image, video, and audio inference. | ⭐ 61 | 2026-05 |
 | [AceDataCloud/MidjourneyMCP](https://github.com/AceDataCloud/MidjourneyMCP) | Generates images, upscales, and variants through Midjourney via Ace Data Cloud. | ⭐ 17 | 2026-11 |
+| [SalumuRamazani/creative-studio-marketplace](https://github.com/SalumuRamazani/creative-studio-marketplace) | Hosted Creative Studio MCP (OAuth, Streamable HTTP): 52 tools across 78 video, image, and audio models with per-job credit pricing, for Claude, ChatGPT, Cursor, and VS Code. | ⭐ 0 | 2026-12 |
 
 ---
 
