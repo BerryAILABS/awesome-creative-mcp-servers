@@ -81,6 +81,7 @@ Agents are moving past raw text prompts into declarative composition, automated 
 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 42 FFmpeg editing tools wrapped in a deterministic machine-readable contract for automated video cuts. | ⭐ 4.6k | 2026-11 |
 | [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | Single-portrait to talking-head video generation with lip-sync and 5 styling modes. | ⭐ 1.8k | 2026-10 |
 | [ChatCut-Inc/agent-plugin](https://github.com/ChatCut-Inc/agent-plugin) | Conversational video editor plugin enabling agents to slice, reorder, and export video clips. | ⭐ 1.0k | 2026-11 |
+| [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Local stdio server for trimming footage, creating motion graphics and rendering an editable video timeline. | ⭐ 705 | 2026-12 |
 | [VelornLabs/velorn](https://github.com/VelornLabs/velorn) | AI-native video editing engine built around real timeline sequences and generative asset tracks. | ⭐ 524 | 2026-10 |
 | [mcp-use/remotion-mcp-app](https://github.com/mcp-use/remotion-mcp-app) | React-based programmatic video generation in Remotion with an interactive preview player. | ⭐ 60 | 2026-10 |
 | [runwayml/runway-api-mcp-server](https://github.com/runwayml/runway-api-mcp-server) | Official Runway server for generative video generation and motion brush triggers. | ⭐ 23 | 2026-09 |
