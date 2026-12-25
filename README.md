@@ -39,6 +39,7 @@ In 2025, design MCP servers only extracted read-only layers. Today, the focus is
 | [awdr74100/figwright](https://github.com/awdr74100/figwright) | Two-way Figma MCP server: turns canvas designs into clean code, and pushes code updates back to the canvas. | ⭐ 1.3k | 2026-11 |
 | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | Agent kit for programmatically creating marketing posters, social posts, slides, and landing pages. | ⭐ 1.0k | 2026-11 |
 | [penpot/penpot-mcp](https://github.com/penpot/penpot-mcp) | Official open-source design tool integration for reading and editing Penpot project boards. | ⭐ 535 | 2026-03 |
+| [jangtrinh/design-os-studio](https://github.com/jangtrinh/design-os-studio) | Free native Rust desktop UI design editor with local .fig file compatibility, Dev Mode code export, and a 39-tool bidirectional local MCP server for agent + human canvas editing (source-available, PolyForm Shield). | ⭐ 185 | 2026-12 |
 
 ---
 

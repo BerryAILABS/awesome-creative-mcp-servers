@@ -18,6 +18,7 @@ comfyui-mcp,https://github.com/artokun/comfyui-mcp,Image Generation,894,2026-11,
 Adobe_Premiere_Pro_MCP,https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP,DCC & Video,824,2026-11,stdio,No,Adobe Premiere Pro MCP tools for timeline and sequence editing
 photoshop-mcp,https://github.com/alisaitteke/photoshop-mcp,DCC & Raster,811,2026-11,stdio,No,118 tools exposing Photoshop layers, typography, and documents
 penpot-mcp,https://github.com/penpot/penpot-mcp,Design & UI,535,2026-03,stdio,No,Official Penpot open-source design tool MCP server
+design-os-studio,https://github.com/jangtrinh/design-os-studio,Design & UI,185,2026-12,stdio,No,Free native Rust desktop UI design editor with local .fig compatibility and a 39-tool local MCP server for agent and human canvas editing
 velorn,https://github.com/VelornLabs/velorn,Video & Motion,524,2026-10,stdio,No,AI-native video editor built around real timelines and generative tracks
 comfyui-mcp-server,https://github.com/joenorton/comfyui-mcp-server,Image Generation,410,2026-02,stdio,No,Lightweight Python-based MCP server for local ComfyUI
 creative-ad-agent,https://github.com/DV0x/creative-ad-agent,Ad Automation,129,2026-09,stdio,No,Multi-agent system for generating Meta and Instagram ad creatives
